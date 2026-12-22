@@ -18,6 +18,7 @@ from timetabler.timetable_csv import read_timetable, write_timetable
 from timetabler.web.cells import plain
 
 SHOWN = 10  # sentences of one kind before "and N more"
+WARNINGS = 3  # the same for warnings about the data; diagnose lists them all
 
 
 def main(argv=None):
@@ -29,7 +30,8 @@ def main(argv=None):
         if args.run is _serve:
             return _serve(args)
         problem = load(args.folder)
-        _list(problem.warnings, "warning: ", sys.stderr)
+        shown = None if args.run is _diagnose else WARNINGS
+        _list(problem.warnings, "warning: ", sys.stderr, shown, " (diagnose lists them all)")
         return args.run(problem, args)
     except LoadError as error:
         for line in error.errors:
@@ -159,11 +161,11 @@ def _print_reasons(reasons):
         print("Found no proof that a timetable is impossible (the counts do not prove one exists).")
 
 
-def _list(sentences, prefix, stream=None):
-    for sentence in sentences[:SHOWN]:
+def _list(sentences, prefix, stream=None, shown=SHOWN, hint=""):
+    for sentence in sentences[:shown]:
         print(f"{prefix}{sentence}", file=stream)
-    if len(sentences) > SHOWN:
-        print(f"{prefix}... and {len(sentences) - SHOWN} more", file=stream)
+    if shown is not None and len(sentences) > shown:
+        print(f"{prefix}... and {len(sentences) - shown} more{hint}", file=stream)
 
 
 def _at_least(kind, lowest):

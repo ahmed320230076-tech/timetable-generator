@@ -11,6 +11,7 @@ from builders import FACULTY, files, small, small_files
 import timetabler.cli
 from timetabler.check import check
 from timetabler.cli import main
+from timetabler.model import load
 from timetabler.search import search
 from timetabler.solve import solve
 from timetabler.timetable_csv import read_timetable, to_csv
@@ -66,10 +67,16 @@ def test_solve_writes_a_timetable_that_check_accepts(tmp_path, capsys):
     said = capsys.readouterr()
     assert "Placed 341 of 341 lessons" in said.out
     assert "Checked: every lesson placed, no rule broken." in said.out
-    assert "warning: " in said.err and "... and" in said.err
+    warnings = said.err.splitlines()
+    assert len(warnings) == 4  # three of them, and how many more there are
+    assert warnings[-1].endswith(" more (diagnose lists them all)")
     assert len(said.out.splitlines()) <= 5
     assert main(["check", str(FACULTY), out]) == 0
     assert "Valid: 341 lessons, no rule broken." in capsys.readouterr().out
+    assert main(["diagnose", str(FACULTY)]) == 0
+    every = [f"warning: {warning}" for warning in load(FACULTY).warnings]
+    assert capsys.readouterr().err.splitlines() == every
+    assert warnings[:3] == every[:3] and f"and {len(every) - 3} more" in warnings[3]
 
 
 def test_the_timetable_does_not_depend_on_the_process(tmp_path):
