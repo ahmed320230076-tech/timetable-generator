@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light dark;
+  --page: #f7f7f5;
+  --panel: #ffffff;
+  --text: #1d1f23;
+  --soft: #50555e;
+  --line: #c9ccd1;
+  --accent: #1f5a93;
+  --on-accent: #ffffff;
+  --lecture: #e8eff8;
+  --lecture-edge: #3d6e9e;
+  --lab: #f6eee0;
+  --lab-edge: #8a6420;
+  --good: #1d6b3a;
+  --bad: #9c2b23;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #16181b;
+    --panel: #1f2226;
+    --text: #e8e9eb;
+    --soft: #b3b8c0;
+    --line: #454a52;
+    --accent: #93c1ee;
+    --on-accent: #10253a;
+    --lecture: #1f2d3e;
+    --lecture-edge: #7ba7d6;
+    --lab: #33291a;
+    --lab-edge: #d0a861;
+    --good: #82d3a0;
+    --bad: #ffa59c;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 16px/1.45 system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+main { max-width: 74rem; margin: 0 auto; padding: 1rem; }
+h1 { margin: 0.5rem 0 0.25rem; font-size: 1.6rem; }
+h2 { font-size: 1.15rem; margin: 1.25rem 0 0.5rem; }
+.intro { margin-top: 0; color: var(--soft); }
+
+fieldset { border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+legend { padding: 0 0.35rem; font-weight: 600; }
+#drop { background: var(--panel); border-style: dashed; }
+#source { margin: 0.5rem 0 0.25rem; }
+
+#wanted {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+#wanted a { color: inherit; }
+#wanted .have { color: var(--good); }
+#wanted .have::after { content: " (chosen)"; }
+
+/* Beside the file chooser while closed, so that it takes no room of its own. */
+#format { display: inline-block; margin-left: 1rem; font-size: 0.875rem; }
+#format[open] { display: block; margin: 0.5rem 0 0; }
+#format summary { cursor: pointer; }
+#format dt { font-weight: 600; }
+#format dd { margin: 0 0 0.4rem 1rem; }
+
+.or { margin: 0 0.4rem; color: var(--soft); }
+
+.options, .bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+.inline { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+button, select, input, summary { font: inherit; color: inherit; }
+button, select, input[type="date"], input[type="number"] {
+  background: var(--panel);
+  border: 1px solid var(--soft);
+  border-radius: 6px;
+  padding: 0.3rem 0.75rem;
+  max-width: 100%;
+}
+input[type="number"] { width: 6rem; }
+input[type="file"] { max-width: 100%; vertical-align: middle; }
+label { max-width: 100%; }
+.file { display: inline-block; }
+button { cursor: pointer; }
+button:disabled, button[aria-disabled="true"] { cursor: default; border-style: dashed; }
+.primary, button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+#errors { color: var(--bad); padding-left: 1.2rem; }
+#errors:empty { margin: 0; }
+#verdict p { font-size: 1.25rem; font-weight: 600; margin: 0.75rem 0; }
+#verdict .good { color: var(--good); }
+#verdict .bad { color: var(--bad); }
+
+#numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+}
+#numbers div {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+}
+#numbers dt { font-size: 0.9rem; font-weight: 600; }
+#numbers dd { margin: 0; font-size: 1.7rem; }
+#numbers .why { font-size: 0.85rem; color: var(--soft); }
+
+table { width: 100%; border-collapse: collapse; table-layout: fixed; margin-bottom: 0.75rem; }
+th, td { border: 1px solid var(--line); padding: 0.25rem; vertical-align: top; }
+thead th { font-size: 0.9rem; }
+thead th:first-child { width: 5.5rem; }
+tbody th { font-size: 0.8rem; font-weight: 400; color: var(--soft); text-align: left; }
+tbody th span { display: block; }
+caption.day { text-align: left; font-weight: 600; padding: 0.25rem 0; }
+
+.lesson {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.35rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+/* The kind is also written out; the solid and the double edge differ without colour. */
+.lecture { background: var(--lecture); border-left: 5px solid var(--lecture-edge); }
+.lab { background: var(--lab); border-left: 5px double var(--lab-edge); }
+.kind { color: var(--soft); }
+.pin { margin-top: 0.3rem; padding: 0 0.6rem; min-height: 1.6rem; }
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

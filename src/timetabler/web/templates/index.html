@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timetable generator</title>
+  <link rel="stylesheet" href="static/style.css">
+  <script src="static/app.js" defer></script>
+  <script src="static/week.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Timetable generator</h1>
+  <p class="intro">Give it a faculty's courses, people, rooms and sections. It makes a weekly
+    timetable and checks every rule of it.</p>
+
+  <form id="setup" novalidate>
+    <fieldset id="drop">
+      <legend>Data</legend>
+      <button type="button" id="sample" aria-pressed="false">Use the sample faculty</button>
+      <span class="or">or drop five CSV files here, or</span>
+      <label class="file">choose them
+        <input type="file" id="files" multiple accept=".csv,text/csv">
+      </label>
+      <details id="format">
+        <summary>What the files need</summary>
+        <p>The first line of each file names its columns. The five names further down
+          download the sample files.</p>
+        <dl>
+          <dt>TimeSlots.csv</dt>
+          <dd><code>TimeSlotID</code>, <code>Day</code>, <code>StartTime</code>, <code>EndTime</code> (like <code>9:00 AM</code> or <code>13:30</code>; at most 16 slots a day, and they must not overlap)</dd>
+          <dt>Courses.csv</dt>
+          <dd><code>CourseID</code>, <code>CourseName</code>, <code>Credits</code>, <code>Type</code> (<code>Lecture</code>, <code>Lab</code> or <code>Lecture and Lab</code>, which means two classes a week)</dd>
+          <dt>Instructor.csv</dt>
+          <dd><code>InstructorID</code>, <code>Name</code>, <code>PreferredSlots</code> (<code>Any time</code> or, for example, <code>Not on Monday</code>), <code>QualifiedCourses</code> (course ids in one quoted list: <code>"MTH111, ACM215"</code>)</dd>
+          <dt>Rooms.csv</dt>
+          <dd><code>RoomID</code>, <code>Type</code> (<code>Lecture</code> or <code>Lab</code>), <code>Capacity</code></dd>
+          <dt>Sections.csv</dt>
+          <dd><code>SectionID</code>, <code>StudentCount</code>, <code>Courses</code> (a quoted list as above)</dd>
+        </dl>
+      </details>
+      <p id="source" role="status">No data chosen yet.</p>
+      <ul id="wanted">
+        <li><a href="sample/TimeSlots.csv" download>TimeSlots.csv</a></li>
+        <li><a href="sample/Courses.csv" download>Courses.csv</a></li>
+        <li><a href="sample/Instructor.csv" download>Instructor.csv</a></li>
+        <li><a href="sample/Rooms.csv" download>Rooms.csv</a></li>
+        <li><a href="sample/Sections.csv" download>Sections.csv</a></li>
+      </ul>
+    </fieldset>
+
+    <div class="options">
+      <label><input type="checkbox" id="keep" checked> Keep every teacher's free day</label>
+      <fieldset class="inline">
+        <legend>Effort</legend>
+        <label><input type="radio" name="effort" value="200000" checked> Quick</label>
+        <label><input type="radio" name="effort" value="2000000"> Better (takes longer)</label>
+      </fieldset>
+      <button type="submit" id="make" class="primary">Make the timetable</button>
+    </div>
+  </form>
+
+  <ul id="errors" role="alert"></ul>
+  <div id="verdict" role="status" aria-live="polite"></div>
+
+  <section id="result" hidden aria-label="Timetable">
+    <div id="problems"></div>
+
+    <dl id="numbers">
+      <div><dt>Empty slots between classes</dt><dd id="gaps"></dd>
+        <dd class="why">A section waits between two classes of one day.</dd></div>
+      <div><dt>Early or late classes</dt><dd id="edges"></dd>
+        <dd class="why">In the first or the last slot of a day.</dd></div>
+      <div><dt>Classes above the even daily share</dt><dd id="over"></dd>
+        <dd class="why">More on one day than if the week were spread evenly.</dd></div>
+      <div><dt>Classes on a free day</dt><dd id="day_off"></dd>
+        <dd class="why">On a day the teacher asked to keep free.</dd></div>
+    </dl>
+
+    <div class="bar">
+      <label>Show <select id="what">
+        <option value="section">a section</option>
+        <option value="teacher">a teacher</option>
+        <option value="room">a room</option>
+      </select></label>
+      <label>Which <select id="which"></select></label>
+      <button type="button" id="previous">Previous</button>
+      <button type="button" id="next">Next</button>
+    </div>
+
+    <h2 id="title"></h2>
+    <div id="week"></div>
+
+    <div class="bar">
+      <button type="button" id="again">Make it again, keep the pinned ones</button>
+      <span id="pins" role="status"></span>
+      <button type="button" id="unpin">Unpin all</button>
+    </div>
+    <div class="bar">
+      <button type="button" id="csv">Download the whole timetable (CSV)</button>
+    </div>
+    <fieldset class="bar">
+      <legend>Calendar of what is shown</legend>
+      <label>First day <input type="date" id="first-day"></label>
+      <label>Weeks <input type="number" id="weeks" min="1" max="104" value="14"></label>
+      <button type="button" id="calendar">Download calendar (.ics)</button>
+    </fieldset>
+  </section>
+</main>
+</body>
+</html>
