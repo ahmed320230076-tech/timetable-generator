@@ -1,0 +1,64 @@
+{
+  "options": {
+    "comfort": {
+      "quick": false,
+      "seeds": 10,
+      "steps": [
+        200000,
+        2000000
+      ],
+      "time_limit": 400,
+      "workers": 2
+    },
+    "complete": {
+      "quick": false,
+      "seeds": 20,
+      "workers": 2
+    },
+    "people": {
+      "quick": false,
+      "seeds": 5,
+      "time_limit": 400,
+      "workers": 2
+    },
+    "rooms": {
+      "lecture_rooms": [
+        14,
+        13,
+        12,
+        11,
+        10,
+        9
+      ],
+      "quick": false,
+      "seeds": 10,
+      "workers": 2
+    },
+    "tradeoff": {
+      "lecture_rooms": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "quick": false,
+      "seeds": 10,
+      "steps": 200000,
+      "time_limit": 400,
+      "workers": 2
+    }
+  },
+  "versions": {
+    "matplotlib": "3.11.2",
+    "ortools": "9.15.6755",
+    "python": "3.13.1",
+    "system": "Windows"
+  }
+}

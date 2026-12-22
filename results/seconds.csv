@@ -1,0 +1,460 @@
+experiment,item,seed,seconds
+complete,original,0,0.032
+complete,original,1,0.026
+complete,original,2,0.025
+complete,original,3,0.017
+complete,original,4,0.016
+complete,original,5,0.021
+complete,original,6,0.024
+complete,original,7,0.026
+complete,original,8,0.021
+complete,original,9,0.017
+complete,original,10,0.022
+complete,original,11,0.021
+complete,original,12,0.019
+complete,original,13,0.016
+complete,original,14,0.017
+complete,original,15,0.017
+complete,original,16,0.016
+complete,original,17,0.022
+complete,original,18,0.018
+complete,original,19,0.021
+complete,"original, names trimmed",0,0.015
+complete,"original, names trimmed",1,0.011
+complete,"original, names trimmed",2,0.017
+complete,"original, names trimmed",3,0.010
+complete,"original, names trimmed",4,0.010
+complete,"original, names trimmed",5,0.015
+complete,"original, names trimmed",6,0.014
+complete,"original, names trimmed",7,0.015
+complete,"original, names trimmed",8,0.012
+complete,"original, names trimmed",9,0.016
+complete,"original, names trimmed",10,0.009
+complete,"original, names trimmed",11,0.009
+complete,"original, names trimmed",12,0.018
+complete,"original, names trimmed",13,0.010
+complete,"original, names trimmed",14,0.017
+complete,"original, names trimmed",15,0.010
+complete,"original, names trimmed",16,0.011
+complete,"original, names trimmed",17,0.010
+complete,"original, names trimmed",18,0.010
+complete,"original, names trimmed",19,0.016
+complete,"greedy, days off kept",0,0.014
+complete,"greedy, days off kept",1,0.012
+complete,"greedy, days off kept",2,0.012
+complete,"greedy, days off kept",3,0.015
+complete,"greedy, days off kept",4,0.016
+complete,"greedy, days off kept",5,0.021
+complete,"greedy, days off kept",6,0.024
+complete,"greedy, days off kept",7,0.018
+complete,"greedy, days off kept",8,0.021
+complete,"greedy, days off kept",9,0.019
+complete,"greedy, days off kept",10,0.018
+complete,"greedy, days off kept",11,0.024
+complete,"greedy, days off kept",12,0.018
+complete,"greedy, days off kept",13,0.015
+complete,"greedy, days off kept",14,0.019
+complete,"greedy, days off kept",15,0.028
+complete,"greedy, days off kept",16,0.022
+complete,"greedy, days off kept",17,0.019
+complete,"greedy, days off kept",18,0.016
+complete,"greedy, days off kept",19,0.030
+complete,"greedy, days off ignored",0,0.020
+complete,"greedy, days off ignored",1,0.025
+complete,"greedy, days off ignored",2,0.021
+complete,"greedy, days off ignored",3,0.024
+complete,"greedy, days off ignored",4,0.025
+complete,"greedy, days off ignored",5,0.021
+complete,"greedy, days off ignored",6,0.019
+complete,"greedy, days off ignored",7,0.028
+complete,"greedy, days off ignored",8,0.024
+complete,"greedy, days off ignored",9,0.016
+complete,"greedy, days off ignored",10,0.014
+complete,"greedy, days off ignored",11,0.018
+complete,"greedy, days off ignored",12,0.022
+complete,"greedy, days off ignored",13,0.013
+complete,"greedy, days off ignored",14,0.020
+complete,"greedy, days off ignored",15,0.020
+complete,"greedy, days off ignored",16,0.014
+complete,"greedy, days off ignored",17,0.013
+complete,"greedy, days off ignored",18,0.012
+complete,"greedy, days off ignored",19,0.012
+complete,"search, days off kept",0,0.021
+complete,"search, days off kept",1,0.022
+complete,"search, days off kept",2,0.021
+complete,"search, days off kept",3,0.021
+complete,"search, days off kept",4,0.028
+complete,"search, days off kept",5,0.029
+complete,"search, days off kept",6,0.023
+complete,"search, days off kept",7,0.030
+complete,"search, days off kept",8,0.021
+complete,"search, days off kept",9,0.026
+complete,"search, days off kept",10,0.021
+complete,"search, days off kept",11,0.021
+complete,"search, days off kept",12,0.027
+complete,"search, days off kept",13,0.023
+complete,"search, days off kept",14,0.020
+complete,"search, days off kept",15,0.028
+complete,"search, days off kept",16,0.021
+complete,"search, days off kept",17,0.023
+complete,"search, days off kept",18,0.021
+complete,"search, days off kept",19,0.021
+complete,"search, days off ignored",0,0.022
+complete,"search, days off ignored",1,0.022
+complete,"search, days off ignored",2,0.022
+complete,"search, days off ignored",3,0.022
+complete,"search, days off ignored",4,0.024
+complete,"search, days off ignored",5,0.030
+complete,"search, days off ignored",6,0.022
+complete,"search, days off ignored",7,0.027
+complete,"search, days off ignored",8,0.024
+complete,"search, days off ignored",9,0.025
+complete,"search, days off ignored",10,0.022
+complete,"search, days off ignored",11,0.022
+complete,"search, days off ignored",12,0.022
+complete,"search, days off ignored",13,0.023
+complete,"search, days off ignored",14,0.024
+complete,"search, days off ignored",15,0.022
+complete,"search, days off ignored",16,0.028
+complete,"search, days off ignored",17,0.024
+complete,"search, days off ignored",18,0.040
+complete,"search, days off ignored",19,0.035
+rooms,"greedy, 14 rooms",0,0.013
+rooms,"greedy, 14 rooms",1,0.013
+rooms,"greedy, 14 rooms",2,0.012
+rooms,"greedy, 14 rooms",3,0.012
+rooms,"greedy, 14 rooms",4,0.012
+rooms,"greedy, 14 rooms",5,0.012
+rooms,"greedy, 14 rooms",6,0.013
+rooms,"greedy, 14 rooms",7,0.016
+rooms,"greedy, 14 rooms",8,0.016
+rooms,"greedy, 14 rooms",9,0.012
+rooms,"search, 14 rooms",0,0.021
+rooms,"search, 14 rooms",1,0.022
+rooms,"search, 14 rooms",2,0.021
+rooms,"search, 14 rooms",3,0.022
+rooms,"search, 14 rooms",4,0.024
+rooms,"search, 14 rooms",5,0.021
+rooms,"search, 14 rooms",6,0.022
+rooms,"search, 14 rooms",7,0.022
+rooms,"search, 14 rooms",8,0.022
+rooms,"search, 14 rooms",9,0.021
+rooms,"greedy, 13 rooms",0,0.013
+rooms,"greedy, 13 rooms",1,0.012
+rooms,"greedy, 13 rooms",2,0.013
+rooms,"greedy, 13 rooms",3,0.013
+rooms,"greedy, 13 rooms",4,0.013
+rooms,"greedy, 13 rooms",5,0.013
+rooms,"greedy, 13 rooms",6,0.013
+rooms,"greedy, 13 rooms",7,0.013
+rooms,"greedy, 13 rooms",8,0.013
+rooms,"greedy, 13 rooms",9,0.013
+rooms,"search, 13 rooms",0,0.022
+rooms,"search, 13 rooms",1,0.022
+rooms,"search, 13 rooms",2,0.023
+rooms,"search, 13 rooms",3,0.023
+rooms,"search, 13 rooms",4,0.021
+rooms,"search, 13 rooms",5,0.022
+rooms,"search, 13 rooms",6,0.025
+rooms,"search, 13 rooms",7,0.023
+rooms,"search, 13 rooms",8,0.024
+rooms,"search, 13 rooms",9,0.020
+rooms,"greedy, 12 rooms",0,0.013
+rooms,"greedy, 12 rooms",1,0.018
+rooms,"greedy, 12 rooms",2,0.017
+rooms,"greedy, 12 rooms",3,0.013
+rooms,"greedy, 12 rooms",4,0.014
+rooms,"greedy, 12 rooms",5,0.014
+rooms,"greedy, 12 rooms",6,0.013
+rooms,"greedy, 12 rooms",7,0.013
+rooms,"greedy, 12 rooms",8,0.025
+rooms,"greedy, 12 rooms",9,0.023
+rooms,"search, 12 rooms",0,0.042
+rooms,"search, 12 rooms",1,0.045
+rooms,"search, 12 rooms",2,0.027
+rooms,"search, 12 rooms",3,0.026
+rooms,"search, 12 rooms",4,0.037
+rooms,"search, 12 rooms",5,0.023
+rooms,"search, 12 rooms",6,0.024
+rooms,"search, 12 rooms",7,0.027
+rooms,"search, 12 rooms",8,0.044
+rooms,"search, 12 rooms",9,0.043
+rooms,"greedy, 11 rooms",0,0.025
+rooms,"greedy, 11 rooms",1,0.023
+rooms,"greedy, 11 rooms",2,0.025
+rooms,"greedy, 11 rooms",3,0.025
+rooms,"greedy, 11 rooms",4,0.025
+rooms,"greedy, 11 rooms",5,0.026
+rooms,"greedy, 11 rooms",6,0.026
+rooms,"greedy, 11 rooms",7,0.025
+rooms,"greedy, 11 rooms",8,0.024
+rooms,"greedy, 11 rooms",9,0.024
+rooms,"search, 11 rooms",0,0.044
+rooms,"search, 11 rooms",1,0.046
+rooms,"search, 11 rooms",2,0.034
+rooms,"search, 11 rooms",3,0.030
+rooms,"search, 11 rooms",4,0.040
+rooms,"search, 11 rooms",5,0.037
+rooms,"search, 11 rooms",6,0.028
+rooms,"search, 11 rooms",7,0.031
+rooms,"search, 11 rooms",8,0.027
+rooms,"search, 11 rooms",9,0.024
+rooms,"greedy, 10 rooms",0,0.017
+rooms,"greedy, 10 rooms",1,0.018
+rooms,"greedy, 10 rooms",2,0.017
+rooms,"greedy, 10 rooms",3,0.014
+rooms,"greedy, 10 rooms",4,0.019
+rooms,"greedy, 10 rooms",5,0.023
+rooms,"greedy, 10 rooms",6,0.017
+rooms,"greedy, 10 rooms",7,0.025
+rooms,"greedy, 10 rooms",8,0.025
+rooms,"greedy, 10 rooms",9,0.017
+rooms,"search, 10 rooms",0,0.047
+rooms,"search, 10 rooms",1,0.036
+rooms,"search, 10 rooms",2,0.047
+rooms,"search, 10 rooms",3,0.031
+rooms,"search, 10 rooms",4,0.048
+rooms,"search, 10 rooms",5,0.040
+rooms,"search, 10 rooms",6,0.039
+rooms,"search, 10 rooms",7,0.039
+rooms,"search, 10 rooms",8,0.045
+rooms,"search, 10 rooms",9,0.051
+rooms,"greedy, 9 rooms",0,0.022
+rooms,"greedy, 9 rooms",1,0.016
+rooms,"greedy, 9 rooms",2,0.013
+rooms,"greedy, 9 rooms",3,0.016
+rooms,"greedy, 9 rooms",4,0.016
+rooms,"greedy, 9 rooms",5,0.022
+rooms,"greedy, 9 rooms",6,0.020
+rooms,"greedy, 9 rooms",7,0.022
+rooms,"greedy, 9 rooms",8,0.023
+rooms,"greedy, 9 rooms",9,0.021
+rooms,"search, 9 rooms",0,7.517
+rooms,"search, 9 rooms",1,7.368
+rooms,"search, 9 rooms",2,7.960
+rooms,"search, 9 rooms",3,8.040
+rooms,"search, 9 rooms",4,7.992
+rooms,"search, 9 rooms",5,5.425
+rooms,"search, 9 rooms",6,5.429
+rooms,"search, 9 rooms",7,5.366
+rooms,"search, 9 rooms",8,5.405
+rooms,"search, 9 rooms",9,5.418
+tradeoff,"search and improve, 10 rooms",0,0.467
+tradeoff,"search and improve, 10 rooms",1,0.421
+tradeoff,"search and improve, 10 rooms",2,0.481
+tradeoff,"search and improve, 10 rooms",3,0.440
+tradeoff,"search and improve, 10 rooms",4,0.442
+tradeoff,"search and improve, 10 rooms",5,0.570
+tradeoff,"search and improve, 10 rooms",6,0.467
+tradeoff,"search and improve, 10 rooms",7,0.433
+tradeoff,"search and improve, 10 rooms",8,0.477
+tradeoff,"search and improve, 10 rooms",9,0.413
+tradeoff,"exact, 10 rooms",,61.837
+tradeoff,"search and improve, 11 rooms",0,0.449
+tradeoff,"search and improve, 11 rooms",1,0.427
+tradeoff,"search and improve, 11 rooms",2,0.415
+tradeoff,"search and improve, 11 rooms",3,0.432
+tradeoff,"search and improve, 11 rooms",4,0.498
+tradeoff,"search and improve, 11 rooms",5,0.418
+tradeoff,"search and improve, 11 rooms",6,0.405
+tradeoff,"search and improve, 11 rooms",7,0.411
+tradeoff,"search and improve, 11 rooms",8,0.416
+tradeoff,"search and improve, 11 rooms",9,0.411
+tradeoff,"exact, 11 rooms",,141.356
+tradeoff,"search and improve, 12 rooms",0,0.476
+tradeoff,"search and improve, 12 rooms",1,0.491
+tradeoff,"search and improve, 12 rooms",2,0.502
+tradeoff,"search and improve, 12 rooms",3,0.526
+tradeoff,"search and improve, 12 rooms",4,0.426
+tradeoff,"search and improve, 12 rooms",5,0.485
+tradeoff,"search and improve, 12 rooms",6,0.417
+tradeoff,"search and improve, 12 rooms",7,0.435
+tradeoff,"search and improve, 12 rooms",8,0.437
+tradeoff,"search and improve, 12 rooms",9,0.430
+tradeoff,"exact, 12 rooms",,56.147
+tradeoff,"search and improve, 13 rooms",0,0.419
+tradeoff,"search and improve, 13 rooms",1,0.411
+tradeoff,"search and improve, 13 rooms",2,0.408
+tradeoff,"search and improve, 13 rooms",3,0.422
+tradeoff,"search and improve, 13 rooms",4,0.400
+tradeoff,"search and improve, 13 rooms",5,0.408
+tradeoff,"search and improve, 13 rooms",6,0.532
+tradeoff,"search and improve, 13 rooms",7,0.402
+tradeoff,"search and improve, 13 rooms",8,0.402
+tradeoff,"search and improve, 13 rooms",9,0.402
+tradeoff,"exact, 13 rooms",,56.013
+tradeoff,"search and improve, 14 rooms",0,0.450
+tradeoff,"search and improve, 14 rooms",1,0.434
+tradeoff,"search and improve, 14 rooms",2,0.449
+tradeoff,"search and improve, 14 rooms",3,0.479
+tradeoff,"search and improve, 14 rooms",4,0.442
+tradeoff,"search and improve, 14 rooms",5,0.448
+tradeoff,"search and improve, 14 rooms",6,0.419
+tradeoff,"search and improve, 14 rooms",7,0.432
+tradeoff,"search and improve, 14 rooms",8,0.441
+tradeoff,"search and improve, 14 rooms",9,0.421
+tradeoff,"exact, 14 rooms",,54.144
+tradeoff,"search and improve, 15 rooms",0,0.414
+tradeoff,"search and improve, 15 rooms",1,0.408
+tradeoff,"search and improve, 15 rooms",2,0.447
+tradeoff,"search and improve, 15 rooms",3,0.413
+tradeoff,"search and improve, 15 rooms",4,0.475
+tradeoff,"search and improve, 15 rooms",5,0.422
+tradeoff,"search and improve, 15 rooms",6,0.480
+tradeoff,"search and improve, 15 rooms",7,0.413
+tradeoff,"search and improve, 15 rooms",8,0.419
+tradeoff,"search and improve, 15 rooms",9,0.396
+tradeoff,"exact, 15 rooms",,170.821
+tradeoff,"search and improve, 16 rooms",0,0.391
+tradeoff,"search and improve, 16 rooms",1,0.398
+tradeoff,"search and improve, 16 rooms",2,0.394
+tradeoff,"search and improve, 16 rooms",3,0.401
+tradeoff,"search and improve, 16 rooms",4,0.428
+tradeoff,"search and improve, 16 rooms",5,0.428
+tradeoff,"search and improve, 16 rooms",6,0.402
+tradeoff,"search and improve, 16 rooms",7,0.404
+tradeoff,"search and improve, 16 rooms",8,0.400
+tradeoff,"search and improve, 16 rooms",9,0.409
+tradeoff,"exact, 16 rooms",,136.456
+tradeoff,"search and improve, 17 rooms",0,0.409
+tradeoff,"search and improve, 17 rooms",1,0.401
+tradeoff,"search and improve, 17 rooms",2,0.397
+tradeoff,"search and improve, 17 rooms",3,0.397
+tradeoff,"search and improve, 17 rooms",4,0.386
+tradeoff,"search and improve, 17 rooms",5,0.393
+tradeoff,"search and improve, 17 rooms",6,0.389
+tradeoff,"search and improve, 17 rooms",7,0.395
+tradeoff,"search and improve, 17 rooms",8,0.417
+tradeoff,"search and improve, 17 rooms",9,0.390
+tradeoff,"exact, 17 rooms",,63.237
+tradeoff,"search and improve, 18 rooms",0,0.432
+tradeoff,"search and improve, 18 rooms",1,0.408
+tradeoff,"search and improve, 18 rooms",2,0.423
+tradeoff,"search and improve, 18 rooms",3,0.433
+tradeoff,"search and improve, 18 rooms",4,0.429
+tradeoff,"search and improve, 18 rooms",5,0.403
+tradeoff,"search and improve, 18 rooms",6,0.450
+tradeoff,"search and improve, 18 rooms",7,0.417
+tradeoff,"search and improve, 18 rooms",8,0.433
+tradeoff,"search and improve, 18 rooms",9,0.422
+tradeoff,"exact, 18 rooms",,48.138
+tradeoff,"search and improve, 19 rooms",0,0.438
+tradeoff,"search and improve, 19 rooms",1,0.446
+tradeoff,"search and improve, 19 rooms",2,0.400
+tradeoff,"search and improve, 19 rooms",3,0.437
+tradeoff,"search and improve, 19 rooms",4,0.407
+tradeoff,"search and improve, 19 rooms",5,0.406
+tradeoff,"search and improve, 19 rooms",6,0.452
+tradeoff,"search and improve, 19 rooms",7,0.413
+tradeoff,"search and improve, 19 rooms",8,0.447
+tradeoff,"search and improve, 19 rooms",9,0.436
+tradeoff,"exact, 19 rooms",,38.463
+tradeoff,"search and improve, 20 rooms",0,0.476
+tradeoff,"search and improve, 20 rooms",1,0.466
+tradeoff,"search and improve, 20 rooms",2,0.449
+tradeoff,"search and improve, 20 rooms",3,0.407
+tradeoff,"search and improve, 20 rooms",4,0.445
+tradeoff,"search and improve, 20 rooms",5,0.397
+tradeoff,"search and improve, 20 rooms",6,0.441
+tradeoff,"search and improve, 20 rooms",7,0.473
+tradeoff,"search and improve, 20 rooms",8,0.410
+tradeoff,"search and improve, 20 rooms",9,0.442
+tradeoff,"exact, 20 rooms",,41.207
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",0,0.407
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",1,0.386
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",2,0.392
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",3,0.389
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",4,0.409
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",5,0.405
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",6,0.394
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",7,0.410
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",8,0.401
+tradeoff,"search and improve, 15 rooms, one more like Teacher 04",9,0.405
+tradeoff,"exact, 15 rooms, one more like Teacher 04",,78.532
+people,without Teacher 01,,0.028
+people,without Teacher 02,,0.028
+people,without Teacher 03,,0.001
+people,without Teacher 04,,0.001
+people,without Teacher 05,,0.001
+people,without Teacher 06,,0.001
+people,without Teacher 07,,0.001
+people,without Teacher 08,,0.022
+people,without Teacher 09,,0.022
+people,without Teacher 10,,0.023
+people,without Teacher 11,,0.023
+people,without Teacher 12,,0.023
+people,without Teacher 13,,0.001
+people,without Teacher 14,,0.024
+people,without Teacher 15,,0.024
+people,without Teacher 16,,0.024
+people,without Teacher 17,,0.024
+people,without Teacher 18,,0.024
+people,without Teacher 19,,0.023
+people,without Teacher 20,,0.001
+people,without Teacher 21,,0.001
+people,without Teacher 22,,0.024
+people,without Teacher 23,,0.023
+people,without Teacher 24,,0.024
+people,without Teacher 25,,0.024
+people,without Teacher 26,,0.024
+people,without Teacher 27,,0.024
+people,without Teacher 28,,0.024
+people,without Teacher 29,,0.024
+people,without Teacher 30,,0.024
+people,without Teacher 31,,0.024
+people,without Teacher 32,,0.024
+people,without Teacher 33,,0.001
+people,without Teacher 34,,0.023
+people,without Teacher 35,,0.024
+people,without Teacher 36,,0.023
+people,without Teacher 37,,0.023
+people,without Teacher 38,,0.023
+people,without Teacher 39,,0.043
+people,without Teacher 40,,0.024
+people,without Teacher 41,,0.024
+people,without Teacher 42,,0.024
+people,without Teacher 43,,0.001
+people,without Teacher 44,,0.025
+people,without Teacher 45,,0.024
+people,without Teacher 46,,0.022
+people,without Teacher 47,,0.023
+people,without Teacher 48,,0.023
+people,without Teacher 49,,0.001
+people,without Teacher 50,,0.023
+people,without Teacher 51,,0.023
+people,without Teacher 52,,0.024
+people,without Teacher 53,,0.024
+people,without Teacher 54,,0.001
+people,without Teacher 55,,0.001
+people,without Teacher 56,,0.001
+comfort,search,0,0.036
+comfort,"improve, 200000 steps (without search)",0,0.412
+comfort,"improve, 2000000 steps (without search)",0,4.029
+comfort,search,1,0.029
+comfort,"improve, 200000 steps (without search)",1,0.414
+comfort,"improve, 2000000 steps (without search)",1,3.787
+comfort,search,2,0.024
+comfort,"improve, 200000 steps (without search)",2,0.448
+comfort,"improve, 2000000 steps (without search)",2,3.942
+comfort,search,3,0.033
+comfort,"improve, 200000 steps (without search)",3,0.427
+comfort,"improve, 2000000 steps (without search)",3,3.987
+comfort,search,4,0.023
+comfort,"improve, 200000 steps (without search)",4,0.363
+comfort,"improve, 2000000 steps (without search)",4,4.312
+comfort,search,5,0.024
+comfort,"improve, 200000 steps (without search)",5,0.405
+comfort,"improve, 2000000 steps (without search)",5,4.185
+comfort,search,6,0.033
+comfort,"improve, 200000 steps (without search)",6,0.556
+comfort,"improve, 2000000 steps (without search)",6,4.335
+comfort,search,7,0.027
+comfort,"improve, 200000 steps (without search)",7,0.378
+comfort,"improve, 2000000 steps (without search)",7,3.903
+comfort,search,8,0.023
+comfort,"improve, 200000 steps (without search)",8,0.409
+comfort,"improve, 2000000 steps (without search)",8,3.964
+comfort,search,9,0.020
+comfort,"improve, 200000 steps (without search)",9,0.409
+comfort,"improve, 2000000 steps (without search)",9,3.924
+comfort,exact,,56.526

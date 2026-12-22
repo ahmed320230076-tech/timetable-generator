@@ -1,0 +1,63 @@
+version,steps,section,day,position,start,course,kind
+as handed in,,S5_L1,Sunday,0,9:00 AM,,
+as handed in,,S5_L1,Sunday,1,10:45 AM,,
+as handed in,,S5_L1,Sunday,2,12:30 PM,,
+as handed in,,S5_L1,Sunday,3,2:15 PM,,
+as handed in,,S5_L1,Monday,0,9:00 AM,,
+as handed in,,S5_L1,Monday,1,10:45 AM,,
+as handed in,,S5_L1,Monday,2,12:30 PM,,
+as handed in,,S5_L1,Monday,3,2:15 PM,ECE111,Lecture
+as handed in,,S5_L1,Tuesday,0,9:00 AM,,
+as handed in,,S5_L1,Tuesday,1,10:45 AM,,
+as handed in,,S5_L1,Tuesday,2,12:30 PM,LRA401,Lecture
+as handed in,,S5_L1,Tuesday,3,2:15 PM,,
+as handed in,,S5_L1,Wednesday,0,9:00 AM,,
+as handed in,,S5_L1,Wednesday,1,10:45 AM,,
+as handed in,,S5_L1,Wednesday,2,12:30 PM,ECE111,Lab
+as handed in,,S5_L1,Wednesday,3,2:15 PM,,
+as handed in,,S5_L1,Thursday,0,9:00 AM,LRA101,Lecture
+as handed in,,S5_L1,Thursday,1,10:45 AM,PHY113,Lab
+as handed in,,S5_L1,Thursday,2,12:30 PM,,
+as handed in,,S5_L1,Thursday,3,2:15 PM,,
+as handed in,,S5_L1,,,,LRA103,Lecture
+as handed in,,S5_L1,,,,PHY113,Lecture
+search,,S5_L1,Sunday,0,9:00 AM,,
+search,,S5_L1,Sunday,1,10:45 AM,PHY113,Lecture
+search,,S5_L1,Sunday,2,12:30 PM,,
+search,,S5_L1,Sunday,3,2:15 PM,PHY113,Lab
+search,,S5_L1,Monday,0,9:00 AM,,
+search,,S5_L1,Monday,1,10:45 AM,,
+search,,S5_L1,Monday,2,12:30 PM,,
+search,,S5_L1,Monday,3,2:15 PM,,
+search,,S5_L1,Tuesday,0,9:00 AM,,
+search,,S5_L1,Tuesday,1,10:45 AM,ECE111,Lab
+search,,S5_L1,Tuesday,2,12:30 PM,,
+search,,S5_L1,Tuesday,3,2:15 PM,,
+search,,S5_L1,Wednesday,0,9:00 AM,LRA103,Lecture
+search,,S5_L1,Wednesday,1,10:45 AM,,
+search,,S5_L1,Wednesday,2,12:30 PM,ECE111,Lecture
+search,,S5_L1,Wednesday,3,2:15 PM,LRA401,Lecture
+search,,S5_L1,Thursday,0,9:00 AM,,
+search,,S5_L1,Thursday,1,10:45 AM,,
+search,,S5_L1,Thursday,2,12:30 PM,LRA101,Lecture
+search,,S5_L1,Thursday,3,2:15 PM,,
+improve,2000000,S5_L1,Sunday,0,9:00 AM,PHY113,Lecture
+improve,2000000,S5_L1,Sunday,1,10:45 AM,,
+improve,2000000,S5_L1,Sunday,2,12:30 PM,,
+improve,2000000,S5_L1,Sunday,3,2:15 PM,,
+improve,2000000,S5_L1,Monday,0,9:00 AM,,
+improve,2000000,S5_L1,Monday,1,10:45 AM,,
+improve,2000000,S5_L1,Monday,2,12:30 PM,,
+improve,2000000,S5_L1,Monday,3,2:15 PM,ECE111,Lecture
+improve,2000000,S5_L1,Tuesday,0,9:00 AM,,
+improve,2000000,S5_L1,Tuesday,1,10:45 AM,LRA401,Lecture
+improve,2000000,S5_L1,Tuesday,2,12:30 PM,PHY113,Lab
+improve,2000000,S5_L1,Tuesday,3,2:15 PM,,
+improve,2000000,S5_L1,Wednesday,0,9:00 AM,,
+improve,2000000,S5_L1,Wednesday,1,10:45 AM,,
+improve,2000000,S5_L1,Wednesday,2,12:30 PM,ECE111,Lab
+improve,2000000,S5_L1,Wednesday,3,2:15 PM,LRA101,Lecture
+improve,2000000,S5_L1,Thursday,0,9:00 AM,,
+improve,2000000,S5_L1,Thursday,1,10:45 AM,,
+improve,2000000,S5_L1,Thursday,2,12:30 PM,LRA103,Lecture
+improve,2000000,S5_L1,Thursday,3,2:15 PM,,

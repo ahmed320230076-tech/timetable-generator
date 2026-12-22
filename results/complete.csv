@@ -1,0 +1,121 @@
+solver,days_off,seed,lessons,missing,unqualified,broken_rules
+original,kept,0,341,103,20,123
+original,kept,1,341,103,20,123
+original,kept,2,341,103,20,123
+original,kept,3,341,104,20,124
+original,kept,4,341,103,20,123
+original,kept,5,341,104,20,124
+original,kept,6,341,103,20,123
+original,kept,7,341,103,20,123
+original,kept,8,341,103,20,123
+original,kept,9,341,103,20,123
+original,kept,10,341,103,20,123
+original,kept,11,341,105,20,125
+original,kept,12,341,104,20,124
+original,kept,13,341,104,20,124
+original,kept,14,341,104,20,124
+original,kept,15,341,103,20,123
+original,kept,16,341,104,20,124
+original,kept,17,341,104,20,124
+original,kept,18,341,103,20,123
+original,kept,19,341,104,20,124
+"original, names trimmed",kept,0,341,2,0,2
+"original, names trimmed",kept,1,341,2,0,2
+"original, names trimmed",kept,2,341,1,0,1
+"original, names trimmed",kept,3,341,2,0,2
+"original, names trimmed",kept,4,341,1,0,1
+"original, names trimmed",kept,5,341,1,0,1
+"original, names trimmed",kept,6,341,0,0,0
+"original, names trimmed",kept,7,341,1,0,1
+"original, names trimmed",kept,8,341,1,0,1
+"original, names trimmed",kept,9,341,2,0,2
+"original, names trimmed",kept,10,341,0,0,0
+"original, names trimmed",kept,11,341,2,0,2
+"original, names trimmed",kept,12,341,1,0,1
+"original, names trimmed",kept,13,341,1,0,1
+"original, names trimmed",kept,14,341,2,0,2
+"original, names trimmed",kept,15,341,1,0,1
+"original, names trimmed",kept,16,341,3,0,3
+"original, names trimmed",kept,17,341,1,0,1
+"original, names trimmed",kept,18,341,2,0,2
+"original, names trimmed",kept,19,341,1,0,1
+greedy,kept,0,341,1,0,1
+greedy,kept,1,341,0,0,0
+greedy,kept,2,341,0,0,0
+greedy,kept,3,341,0,0,0
+greedy,kept,4,341,1,0,1
+greedy,kept,5,341,0,0,0
+greedy,kept,6,341,0,0,0
+greedy,kept,7,341,1,0,1
+greedy,kept,8,341,0,0,0
+greedy,kept,9,341,1,0,1
+greedy,kept,10,341,0,0,0
+greedy,kept,11,341,0,0,0
+greedy,kept,12,341,0,0,0
+greedy,kept,13,341,0,0,0
+greedy,kept,14,341,0,0,0
+greedy,kept,15,341,0,0,0
+greedy,kept,16,341,0,0,0
+greedy,kept,17,341,0,0,0
+greedy,kept,18,341,2,0,2
+greedy,kept,19,341,0,0,0
+greedy,ignored,0,341,0,0,0
+greedy,ignored,1,341,0,0,0
+greedy,ignored,2,341,0,0,0
+greedy,ignored,3,341,0,0,0
+greedy,ignored,4,341,0,0,0
+greedy,ignored,5,341,0,0,0
+greedy,ignored,6,341,0,0,0
+greedy,ignored,7,341,0,0,0
+greedy,ignored,8,341,0,0,0
+greedy,ignored,9,341,0,0,0
+greedy,ignored,10,341,0,0,0
+greedy,ignored,11,341,0,0,0
+greedy,ignored,12,341,0,0,0
+greedy,ignored,13,341,0,0,0
+greedy,ignored,14,341,0,0,0
+greedy,ignored,15,341,0,0,0
+greedy,ignored,16,341,0,0,0
+greedy,ignored,17,341,0,0,0
+greedy,ignored,18,341,0,0,0
+greedy,ignored,19,341,0,0,0
+search,kept,0,341,0,0,0
+search,kept,1,341,0,0,0
+search,kept,2,341,0,0,0
+search,kept,3,341,0,0,0
+search,kept,4,341,0,0,0
+search,kept,5,341,0,0,0
+search,kept,6,341,0,0,0
+search,kept,7,341,0,0,0
+search,kept,8,341,0,0,0
+search,kept,9,341,0,0,0
+search,kept,10,341,0,0,0
+search,kept,11,341,0,0,0
+search,kept,12,341,0,0,0
+search,kept,13,341,0,0,0
+search,kept,14,341,0,0,0
+search,kept,15,341,0,0,0
+search,kept,16,341,0,0,0
+search,kept,17,341,0,0,0
+search,kept,18,341,0,0,0
+search,kept,19,341,0,0,0
+search,ignored,0,341,0,0,0
+search,ignored,1,341,0,0,0
+search,ignored,2,341,0,0,0
+search,ignored,3,341,0,0,0
+search,ignored,4,341,0,0,0
+search,ignored,5,341,0,0,0
+search,ignored,6,341,0,0,0
+search,ignored,7,341,0,0,0
+search,ignored,8,341,0,0,0
+search,ignored,9,341,0,0,0
+search,ignored,10,341,0,0,0
+search,ignored,11,341,0,0,0
+search,ignored,12,341,0,0,0
+search,ignored,13,341,0,0,0
+search,ignored,14,341,0,0,0
+search,ignored,15,341,0,0,0
+search,ignored,16,341,0,0,0
+search,ignored,17,341,0,0,0
+search,ignored,18,341,0,0,0
+search,ignored,19,341,0,0,0

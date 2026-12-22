@@ -1,0 +1,57 @@
+teacher,name,answer,proof_by,reason
+T01,Teacher 01,possible,search,seed 0
+T02,Teacher 02,possible,search,seed 0
+T03,Teacher 03,impossible,diagnose,"ACM215: 18 lessons a week, but only Teacher 55 can teach them, with 16 free slots together"
+T04,Teacher 04,impossible,diagnose,"PHY113, PHY123: 32 lessons a week, but only Teacher 49 can teach them, with 16 free slots together"
+T05,Teacher 05,impossible,diagnose,"LRA101: 12 lessons a week, but nobody can teach them"
+T06,Teacher 06,impossible,diagnose,"PHY113, ECE111, LRA106, PHY123: 60 lessons a week, but only Teacher 04, Teacher 07, Teacher 49 can teach them, with 48 free slots together"
+T07,Teacher 07,impossible,diagnose,"PHY113, ECE111, LRA106, PHY123: 60 lessons a week, but only Teacher 04, Teacher 06, Teacher 49 can teach them, with 48 free slots together"
+T08,Teacher 08,possible,search,seed 0
+T09,Teacher 09,possible,search,seed 0
+T10,Teacher 10,possible,search,seed 0
+T11,Teacher 11,possible,search,seed 0
+T12,Teacher 12,possible,search,seed 0
+T13,Teacher 13,impossible,diagnose,"CSE423: 20 lessons a week, but only Teacher 54 can teach them, with 16 free slots together"
+T14,Teacher 14,possible,search,seed 0
+T15,Teacher 15,possible,search,seed 0
+T16,Teacher 16,possible,search,seed 0
+T17,Teacher 17,possible,search,seed 0
+T18,Teacher 18,possible,search,seed 0
+T19,Teacher 19,possible,search,seed 0
+T20,Teacher 20,impossible,diagnose,"CNC111: 18 lessons a week, but only Teacher 43 can teach them, with 16 free slots together"
+T21,Teacher 21,impossible,diagnose,"MTH212: 18 lessons a week, but only Teacher 56 can teach them, with 16 free slots together"
+T22,Teacher 22,possible,search,seed 0
+T23,Teacher 23,possible,search,seed 0
+T24,Teacher 24,possible,search,seed 0
+T25,Teacher 25,possible,search,seed 0
+T26,Teacher 26,possible,search,seed 0
+T27,Teacher 27,possible,search,seed 0
+T28,Teacher 28,possible,search,seed 0
+T29,Teacher 29,possible,search,seed 0
+T30,Teacher 30,possible,search,seed 0
+T31,Teacher 31,possible,search,seed 0
+T32,Teacher 32,possible,search,seed 0
+T33,Teacher 33,impossible,diagnose,"LRA103: 12 lessons a week, but nobody can teach them"
+T34,Teacher 34,possible,search,seed 0
+T35,Teacher 35,possible,search,seed 0
+T36,Teacher 36,possible,search,seed 0
+T37,Teacher 37,possible,search,seed 0
+T38,Teacher 38,possible,search,seed 0
+T39,Teacher 39,possible,search,seed 0
+T40,Teacher 40,possible,search,seed 0
+T41,Teacher 41,possible,search,seed 0
+T42,Teacher 42,possible,search,seed 0
+T43,Teacher 43,impossible,diagnose,"CNC111: 18 lessons a week, but only Teacher 20 can teach them, with 16 free slots together"
+T44,Teacher 44,possible,search,seed 0
+T45,Teacher 45,possible,search,seed 0
+T46,Teacher 46,possible,search,seed 0
+T47,Teacher 47,possible,search,seed 0
+T48,Teacher 48,possible,search,seed 0
+T49,Teacher 49,impossible,diagnose,"PHY113, PHY123: 32 lessons a week, but only Teacher 04 can teach them, with 16 free slots together"
+T50,Teacher 50,possible,search,seed 0
+T51,Teacher 51,possible,search,seed 0
+T52,Teacher 52,possible,search,seed 0
+T53,Teacher 53,possible,search,seed 0
+T54,Teacher 54,impossible,diagnose,"CSE423: 20 lessons a week, but only Teacher 13 can teach them, with 16 free slots together"
+T55,Teacher 55,impossible,diagnose,"ACM215: 18 lessons a week, but only Teacher 03 can teach them, with 16 free slots together"
+T56,Teacher 56,impossible,diagnose,"MTH212: 18 lessons a week, but only Teacher 21 can teach them, with 16 free slots together"
