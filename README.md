@@ -1,5 +1,7 @@
 # Timetable generator
 
+[![tests](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+
 Makes the weekly timetable of a university faculty and checks it with code that knows nothing
 about how it was made. With the exact solver it also says how far a timetable is from the best one
 possible.

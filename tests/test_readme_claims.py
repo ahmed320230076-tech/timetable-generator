@@ -667,11 +667,17 @@ def test_the_table_blocks_are_the_tables_of_the_results():
     assert re.findall(r"<!-- table:(\w+) -->\n\|", README) == ["complete", "comfort"]
 
 
+def linked_file(target):
+    """What a link of the README leads to. The badge leads to a page on GitHub, made from a file."""
+    name = target.removeprefix("../../actions/workflows/").removesuffix("/badge.svg")
+    return ROOT / (target if name == target else f".github/workflows/{name}")
+
+
 def test_every_link_leads_somewhere():
     targets = re.findall(r"\]\(([^)]+)\)", README)
     assert len(targets) >= 6
     for target in targets:
-        assert (ROOT / target).exists(), target
+        assert linked_file(target).exists(), target
 
 
 def commands():
